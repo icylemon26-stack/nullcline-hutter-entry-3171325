@@ -1,0 +1,16 @@
+{
+  "verdict": "improves",
+  "result": {
+    "blob_bytes": 3158104,
+    "blob_sha256": "62483b1bcb741866600f8ea7d5e90c9d0e1733e7537ce50d1c09447be0bcc9c7",
+    "decoder_bytes": 13221,
+    "decoder_sha256": "032d17995a74085f7ac8430b978490350ac7bec8ff6aff56303aaac93123bf38",
+    "saved_bytes": 121044,
+    "task_id": "hutter-weights-1",
+    "task_sha256": "b34078e556bd401cf71961c1be86ceb6abf797d9a323bdb562aa07ec84ee2880",
+    "total_bytes": 3171325,
+    "verifier_version": "hutter-l1/1"
+  },
+  "result_json": "{\"blob_bytes\":3158104,\"blob_sha256\":\"62483b1bcb741866600f8ea7d5e90c9d0e1733e7537ce50d1c09447be0bcc9c7\",\"decoder_bytes\":13221,\"decoder_sha256\":\"032d17995a74085f7ac8430b978490350ac7bec8ff6aff56303aaac93123bf38\",\"saved_bytes\":121044,\"task_id\":\"hutter-weights-1\",\"task_sha256\":\"b34078e556bd401cf71961c1be86ceb6abf797d9a323bdb562aa07ec84ee2880\",\"total_bytes\":3171325,\"verifier_version\":\"hutter-l1/1\"}",
+  "state_hash": "2fbb8ab078244e4f920ab4c7f8ef2f2eea830d8814b813d073ee4c6df2252547"
+}
